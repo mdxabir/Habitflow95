@@ -1,0 +1,6 @@
+{
+  "name": "HabitFlow",
+  "description": "A personal habit, study, Salah, and productivity tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

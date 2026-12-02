@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">HabitFlow</string>
+    <string name="app_description">A personal habit, study, Salah, and productivity tracker.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_study">Study</string>
+    <string name="nav_salah">Salah</string>
+    <string name="nav_insights">Insights</string>
+    <string name="channel_habit_name">Habit Reminders</string>
+    <string name="channel_habit_desc">Reminders to complete your daily and weekly habits</string>
+    <string name="channel_study_name">Study Reminders</string>
+    <string name="channel_study_desc">Reminders for TES, OBS, and SEI study sessions</string>
+    <string name="channel_salah_name">Salah Reminders</string>
+    <string name="channel_salah_desc">Personal prayer preparation reminders for the five daily prayers</string>
+    <string name="channel_custom_name">Custom Reminders</string>
+    <string name="channel_custom_desc">Your custom personal reminders</string>
+    <string name="nav_fitness">Fitness</string>
+    <string name="health_connect_privacy_title">HabitFlow Health Data Privacy</string>
+</resources>
